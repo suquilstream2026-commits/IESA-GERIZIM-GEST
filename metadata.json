@@ -1,8 +1,9 @@
 {
-  "name": "IESA GERIZIM - GEST",
-  "description": "Sistema integrado de gestão administrativa, financeira e espiritual para a Igreja Evangélica Sinodal de Angola (IESA), com suporte offline e controlo de acessos por departamento.",
+  "name": "Sistema de Gestão IESA",
+  "description": "Plataforma avançada para gestão de membros, departamentos, áreas geográficas e automação de transições por faixa etária da IESA.",
   "requestFramePermissions": [
     "camera",
-    "microphone"
+    "microphone",
+    "geolocation"
   ]
 }

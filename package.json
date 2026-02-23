@@ -4,16 +4,27 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "tsx server.ts",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "lint": "tsc --noEmit"
   },
   "dependencies": {
-    "react": "^19.2.4",
     "@google/genai": "^1.40.0",
-    "react-router-dom": "^7.13.0",
+    "@tailwindcss/vite": "^4.0.0-alpha.25",
+    "clsx": "^2.1.1",
+    "date-fns": "^4.1.0",
+    "dexie": "^4.3.0",
+    "dexie-react-hooks": "^4.2.0",
+    "express": "^5.2.1",
+    "lucide-react": "^0.563.0",
+    "motion": "^12.34.3",
+    "react": "^19.2.4",
     "react-dom": "^19.2.4",
-    "lucide-react": "^0.563.0"
+    "react-router-dom": "^7.13.0",
+    "recharts": "^3.7.0",
+    "tailwind-merge": "^3.5.0",
+    "tailwindcss": "^4.0.0-alpha.25"
   },
   "devDependencies": {
     "@types/node": "^22.14.0",
